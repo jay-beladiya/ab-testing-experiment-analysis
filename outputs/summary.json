@@ -1,0 +1,103 @@
+{
+  "rows_raw": 294478,
+  "date_min": "2017-01-02 13:42:05.378582",
+  "date_max": "2017-01-24 13:41:54.460509",
+  "n_days": 23,
+  "mismatch_rows": 3893,
+  "mismatch_rate": 0.013220002852505111,
+  "duplicate_user_ids": 3894,
+  "rows_clean": 290584,
+  "srm": {
+    "n_control": 145274,
+    "n_treatment": 145310,
+    "chi2": 0.004459984032155934,
+    "p_value": 0.9467543681597944
+  },
+  "primary": {
+    "rate_control": 0.1203863045004612,
+    "rate_treatment": 0.11880806551510564,
+    "diff_pp": -0.15782389853555567,
+    "relative_lift_pct": -1.310978845894809,
+    "relative_lift_ci_pct": [
+      -3.23905650412436,
+      0.6555180683057493
+    ],
+    "ci_diff_pp": [
+      -0.39378602450527367,
+      0.0781382274341623
+    ],
+    "z": -1.3109241984234394,
+    "p_value": 0.18988337448195103,
+    "conv_control": 17489,
+    "conv_treatment": 17264
+  },
+  "power": {
+    "baseline_rate": 0.1203863045004612,
+    "n_per_group_avg": 145292,
+    "mde_at_80pct_power_pp": 0.3402935776120222,
+    "n_needed_for_1pp": 17214,
+    "n_needed_for_0.5pp": 67679,
+    "n_needed_for_2pp": 4449,
+    "power_for_observed_effect": 0.2557729368094035
+  },
+  "peeking": {
+    "min_cumulative_p": 0.12694466191101084,
+    "days_below_0.05": 0,
+    "final_p": 0.18988337448195103,
+    "obf_bounds_5_looks": [
+      4.382612702882908,
+      3.098975161522808,
+      2.53030262376332,
+      2.191306351441454,
+      1.959963984540054
+    ]
+  },
+  "novelty": {
+    "first_half": {
+      "diff_pp": -0.0653669876408608,
+      "p_value": 0.6942716468129853,
+      "n": 151097
+    },
+    "second_half": {
+      "diff_pp": -0.2570443202888517,
+      "p_value": 0.14074297782353828,
+      "n": 139487
+    }
+  },
+  "country_match_rate": 1.0,
+  "guardrails": {
+    "country_balance": {
+      "chi2": 1.7892764688037555,
+      "p_value": 0.40875544555451915
+    },
+    "country_segments": [
+      {
+        "country": "CA",
+        "n": 14499,
+        "rate_control": 0.11878299527646569,
+        "rate_treatment": 0.11190247911245035,
+        "diff_pp": -0.6880516164015332,
+        "p_value": 0.19466563188528263
+      },
+      {
+        "country": "UK",
+        "n": 72466,
+        "rate_control": 0.12002200220022002,
+        "rate_treatment": 0.1211709965102753,
+        "diff_pp": 0.11489943100552735,
+        "p_value": 0.6348645861921696
+      },
+      {
+        "country": "US",
+        "n": 203619,
+        "rate_control": 0.12062998938220143,
+        "rate_treatment": 0.11846559963887227,
+        "diff_pp": -0.21643897433291648,
+        "p_value": 0.1322743470016794
+      }
+    ],
+    "daily_traffic_cv": 0.15301249960075824,
+    "daily_traffic_min": 5712,
+    "daily_traffic_max": 13387
+  }
+}
